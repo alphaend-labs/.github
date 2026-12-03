@@ -27,4 +27,4 @@ We think quant should be more open: the field advances when the tools are shared
 - **Out-of-sample · 样本外** — What you look at while researching and what you judge on must stay apart. 研究时能看的数据和验收数据必须分开。
 
 ### Links
-🌐 [alphaendlabs.com](https://alphaendlabs.com) · 🤗 [Hugging Face](https://huggingface.co/alphaend-labs) · ✉️ hello@alphaendlabs.com
+🌐 [alphaendlabs.com](https://alphaendlabs.com) · 🤗 [Hugging Face](https://huggingface.co/alphaend-labs) · 📦 [PyPI](https://pypi.org/org/alphaend-labs/) · ✉️ hello@alphaendlabs.com
